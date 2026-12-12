@@ -152,3 +152,15 @@ body{background:#19191a}.nav{background:#19191ae8}.featured.phelp{background:#20
  .footer{gap:16px;padding-top:24px;padding-bottom:24px}
  .scroll-progress{display:none}
 }
+
+/* Public research and shareable project case. */
+#aquarium-estudo,#pesquisa,#smart-resume{scroll-margin-top:105px}
+.case-summary{padding:20px 0 0;border-top:1px solid #35434a;color:var(--muted-foreground);line-height:1.7}
+.case-summary h4,.research-panel h4{margin:0 0 8px;color:var(--foreground);font-weight:650}
+.case-summary p{margin:0 0 10px;max-width:74ch}
+.research-panel{margin:0}
+.research-panel .eyebrow{display:inline-flex;align-items:center;gap:8px}
+.research-panel h3{font-size:clamp(1.4rem,3vw,2.1rem);margin:20px 0 12px}
+.research-panel p{color:var(--muted-foreground);line-height:1.7;max-width:72ch;margin:0}
+.research-panel .detail-columns{padding-top:24px}
+@media(max-width:580px){.nav nav a{font-size:11px}.nav nav{gap:10px}.nav nav a:last-child svg{display:none}.research-panel .detail-columns{gap:18px}}
