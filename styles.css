@@ -154,7 +154,7 @@ body{background:#19191a}.nav{background:#19191ae8}.featured.phelp{background:#20
 }
 
 /* Public research and shareable project case. */
-#aquarium-estudo,#pesquisa,#smart-resume{scroll-margin-top:105px}
+#aquarium-estudo,#pesquisa{scroll-margin-top:105px}
 .case-summary{padding:20px 0 0;border-top:1px solid #35434a;color:var(--muted-foreground);line-height:1.7}
 .case-summary h4,.research-panel h4{margin:0 0 8px;color:var(--foreground);font-weight:650}
 .case-summary p{margin:0 0 10px;max-width:74ch}
@@ -164,3 +164,9 @@ body{background:#19191a}.nav{background:#19191ae8}.featured.phelp{background:#20
 .research-panel p{color:var(--muted-foreground);line-height:1.7;max-width:72ch;margin:0}
 .research-panel .detail-columns{padding-top:24px}
 @media(max-width:580px){.nav nav a{font-size:11px}.nav nav{gap:10px}.nav nav a:last-child svg{display:none}.research-panel .detail-columns{gap:18px}}
+
+.aquarium-links{display:flex;align-items:center;flex-wrap:wrap;gap:0 20px;margin-top:10px}
+.aquarium-links a:first-child{color:var(--primary)}
+.aquarium-cover .project-preview img,.project-modal-card.aquarium .project-preview img{height:100%;object-fit:contain}
+.availability{margin:0 0 16px;line-height:1.5;text-wrap:balance}
+.research-panel .project-heading{flex-wrap:wrap}
